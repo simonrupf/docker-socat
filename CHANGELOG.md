@@ -1,5 +1,8 @@
 # socat change log
 
+## 0.2.6
+update to Alpine 3.25 / socat 1.8.1.3-r1 / openssl 3.5.10
+
 ## 0.2.5
 update to Alpine 3.24 / socat 1.8.1.3-r0 / openssl 3.5.7
 
